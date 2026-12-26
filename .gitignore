@@ -1,0 +1,13 @@
+node_modules/
+
+# Local deployment configuration and operational data
+config
+data/*.db
+sent_result.txt
+
+# Local TLS material
+public/ssl/
+
+# Bundled Windows runtime installers (distribute separately)
+node.exe
+vc_redist.x64.exe
